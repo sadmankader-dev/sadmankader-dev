@@ -13,6 +13,15 @@ Detected and investigated real SSH attacks using live data from my honeypot.
 
 `Microsoft Sentinel` `KQL` `MITRE ATT&CK`
 
+### [Phishing Email Analyser](https://github.com/sadmankader-dev/phishing-email-analyser)
+A Python tool that scores suspicious emails and explains why each one was flagged.
+
+- Checks the sender, SPF, DKIM and DMARC results, links and attachments
+- Tested it on 6 real emails and cut false alarms from 3 to 0
+- Found that the fix let a fake bank email through, then added a check to catch it
+
+`Python` `Email security` `SPF / DKIM / DMARC`
+
 ### [SSH Honeypot on Azure](https://github.com/sadmankader-dev/azure-ssh-honeypot)
 A decoy server that has been recording real attacks from the internet since December 2026.
 
@@ -23,11 +32,11 @@ A decoy server that has been recording real attacks from the internet since Dece
 
 ## 🌱 Currently learning
 
-Python, Linux, cloud security and log analysis with KQL
+Python for security automation, Linux, cloud security and log analysis with KQL
 
 ## 📫 Contact
 
-I'm looking for a **cybersecurity internship starting April 2027**.
+I'm looking for a **cybersecurity internship in Malaysia, starting April 2027**.
 
 - [LinkedIn](https://www.linkedin.com/in/sadman-kader-1a918234b/)
 - sadmankader.dev@gmail.com

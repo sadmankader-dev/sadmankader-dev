@@ -30,6 +30,15 @@ A decoy server that has been recording real attacks from the internet since Dece
 
 `Cowrie` `Linux` `Azure` `iptables` `systemd`
 
+### [AirBas](https://github.com/sadmankader-dev/airbas)
+A concept website for booking plane tickets, with 3D scenes that follow your scroll. **[Try the live demo](https://sadmankader-dev.github.io/airbas/)**
+
+- Built a five-step booking flow, with separate layouts for computers and phones
+- Added a demo login with hashed passwords, account lockout and two-step codes
+- Designed for accessibility, with large text, a pause motion button and reduced-motion support
+
+`JavaScript` `Three.js` `HTML / CSS` `Figma`
+
 ## 🌱 Currently learning
 
 Python for security automation, Linux, cloud security and log analysis with KQL
